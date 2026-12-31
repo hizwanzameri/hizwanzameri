@@ -7,7 +7,7 @@ UI/UX Developer
 A dedicated UI/UX Developer passionate about creating intuitive and engaging user experiences.
 
 *   🌍  I'm based in Malaysia
-*   🖥️  See my portfolio at [hizwanzameri.github.io](http://hizwanzameri.github.io)
+*   🖥️  See my portfolio at [hizwan.dev](https://hizwan.dev)
 *   ✉️  You can contact me at [hizwanzameri@gmail.com](mailto:hizwanzameri@gmail.com)
 
 ### Skills 
